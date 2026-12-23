@@ -16,6 +16,7 @@ cada sección tiene un enlace que filtra los repos por su tema.
 
 - [**juego-backrooms-lan**](https://github.com/StevenCarrilloLoor/juego-backrooms-lan) — Mod para jugar a Escape the Backrooms por LAN o VPN (ZeroTier, Tailscale, Radmin): crea salas y entra por IP. Con instalador para Windows
 - [**juego-barotrauma-lan**](https://github.com/StevenCarrilloLoor/juego-barotrauma-lan) — Jugar a Barotrauma por red local o VPN (ZeroTier, Radmin, Hamachi, Tailscale) con el servidor dedicado, con y sin Steam
+- [**juego-escapists2-lan**](https://github.com/StevenCarrilloLoor/juego-escapists2-lan) — Mod para jugar a The Escapists 2 con amigos por LAN o VPN (ZeroTier, Tailscale, Radmin). Con instalador para Windows
 - [**juego-zomboid-lanzador-viewpoint**](https://github.com/StevenCarrilloLoor/juego-zomboid-lanzador-viewpoint) — Lanzador de un clic para el servidor Project Viewpoint de Project Zomboid: sincroniza mods, arregla el juego tras una actualizacion, elige la RAM y se actualiza solo con firma. En planificacion.
 - [**juego-darkest-gestor-de-mods**](https://github.com/StevenCarrilloLoor/juego-darkest-gestor-de-mods) — Gestor de mods de Darkest Dungeon 1: detecta conflictos, ordena la carga y reescribe las partidas byte a byte (WPF, .NET 9)
 - [**juego-darkest-visor-de-animaciones**](https://github.com/StevenCarrilloLoor/juego-darkest-visor-de-animaciones) — Visor de animaciones Spine 2.1 de Darkest Dungeon 1: reproduce, inspecciona y exporta a PNG o GIF (WPF, .NET 9)
